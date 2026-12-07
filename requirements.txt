@@ -1,0 +1,6 @@
+pandas
+scikit-surprise
+joblib
+streamlit
+seaborn
+matplotlib

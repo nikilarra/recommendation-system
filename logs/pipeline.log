@@ -1,0 +1,5 @@
+2026-10-10 12:43:37,455 - INFO - Pipeline started
+2026-10-10 12:43:37,762 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-10-10 12:43:37,791 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-10-10 12:43:38,074 - INFO - EDA done
+2026-10-10 12:43:38,749 - INFO - Models trained and saved
